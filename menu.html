@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Spice Delight Restaurant</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Segoe UI", sans-serif;
+            background: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092")
+                        no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        /* Dark overlay for better readability */
+        .overlay {
+            background-color: rgba(0, 0, 0, 0.65);
+            min-height: 100vh;
+            padding: 20px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #ffffff;
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.4);
+        }
+
+        .title {
+            text-align: center;
+            color: #8b0000;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #555;
+            margin-bottom: 30px;
+        }
+
+        .info {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 14px;
+            color: #444;
+        }
+
+        h2 {
+            color: #333;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 5px;
+            margin-top: 30px;
+        }
+
+        .menu-item {
+            margin: 15px 0;
+            overflow: auto;
+        }
+
+        .item-name {
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        .price {
+            float: right;
+            color: green;
+            font-weight: bold;
+        }
+
+        .menu-item p {
+            margin: 5px 0;
+            color: #666;
+            font-size: 14px;
+        }
+
+        .veg {
+            color: green;
+            margin-right: 5px;
+        }
+
+        .nonveg {
+            color: red;
+            margin-right: 5px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            font-size: 13px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+<div class="overlay">
+    <div class="container">
+
+        <h1 class="title">🍴 Spice Delight Restaurant</h1>
+        <p class="subtitle">Authentic Indian & Continental Cuisine</p>
+
+        <div class="info">
+            📍 Chennai | ⏰ 11:00 AM – 11:00 PM <br>
+            📞 +91 98765 43210 | ⭐ Rated 4.6/5
+        </div>
+
+        <h2>Starters</h2>
+        <div class="menu-item">
+            <span class="item-name"><span class="veg">🟢</span>Paneer Tikka</span>
+            <span class="price">₹220</span>
+            <p>Char-grilled paneer cubes marinated in spices</p>
+        </div>
+
+        <div class="menu-item">
+            <span class="item-name"><span class="veg">🟢</span>Veg Spring Rolls</span>
+            <span class="price">₹180</span>
+            <p>Crispy rolls stuffed with fresh vegetables</p>
+        </div>
+
+        <div class="menu-item">
+            <span class="item-name"><span class="nonveg">🔴</span>Chicken 65</span>
+            <span class="price">₹260</span>
+            <p>Spicy deep-fried chicken, chef’s special</p>
+        </div>
+
+        <h2>Main Course</h2>
+        <div class="menu-item">
+            <span class="item-name"><span class="veg">🟢</span>Veg Biryani</span>
+            <span class="price">₹240</span>
+            <p>Fragrant basmati rice with vegetables</p>
+        </div>
+
+        <div class="menu-item">
+            <span class="item-name"><span class="veg">🟢</span>Paneer Butter Masala</span>
+            <span class="price">₹260</span>
+            <p>Rich creamy tomato-based curry</p>
+        </div>
+
+        <div class="menu-item">
+            <span class="item-name"><span class="nonveg">🔴</span>Chicken Biryani</span>
+            <span class="price">₹320</span>
+            <p>Hyderabadi dum-style chicken biryani</p>
+        </div>
+
+        <div class="menu-item">
+            <span class="item-name"><span class="nonveg">🔴</span>Mutton Rogan Josh</span>
+            <span class="price">₹380</span>
+            <p>Slow-cooked Kashmiri mutton curry</p>
+        </div>
+
+        <h2>Desserts</h2>
+        <div class="menu-item">
+            <span class="item-name">Gulab Jamun</span>
+            <span class="price">₹90</span>
+            <p>Soft milk dumplings in sugar syrup</p>
+        </div>
+
+        <div class="menu-item">
+            <span class="item-name">Brownie with Ice Cream</span>
+            <span class="price">₹160</span>
+            <p>Warm chocolate brownie served with vanilla ice cream</p>
+        </div>
+
+        <h2>Beverages</h2>
+        <div class="menu-item">
+            <span class="item-name">Fresh Lime Soda</span>
+            <span class="price">₹80</span>
+            <p>Sweet / Salt / Masala</p>
+        </div>
+
+        <div class="menu-item">
+            <span class="item-name">Cold Coffee</span>
+            <span class="price">₹120</span>
+            <p>Chilled coffee with creamy froth</p>
+        </div>
+
+        <div class="footer">
+            © 2026 Spice Delight Restaurant | Designed for Academic Project
+        </div>
+
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fixed Background with Centered Title</title>
+  <style>
+    /* Set the background image */
+    body {
+      background-image: url('https://th.bing.com/th/id/OIP.VicIyUxjtZ5Jx-FowEGv5QHaJq?w=129&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7'); /* Replace with your image URL */
+      background-position: center center;  /* Center the image */
+      background-attachment: fixed;  /* Make the background fixed while scrolling */
+      background-size: cover;  /* Ensure the background image covers the screen */
+      height: 100vh;  /* Set height to full viewport */
+      margin: 0;  /* Remove default margin */
+      display: flex;
+      flex-direction: column;
+      justify-content: center;  /* Vertically center content */
+    }
+
+    /* Title style */
+    h1 {
+      position: absolute; /* Keep the title fixed */
+      top: 50%; /* Position title at the vertical center of the screen */
+      left: 50%; /* Position title at the horizontal center */
+      transform: translate(-50%, -50%); /* Adjust to perfectly center it */
+      color: white; /* Title color */
+      font-size: 3rem; /* Adjust font size */
+      text-align: center; /* Center text horizontally */
+    }
+  </style>
+</head>
+<body>
+  <h1>Your Title Here</h1>
+  <div>
+    <!-- Additional content for scrolling -->
+    <p style="color: white; text-align: center; font-size: 1.5rem; margin-top: 20px;">Scroll to see the effect!</p>
+    <div style="height: 2000px; background-color: rgba(10, 90, 0, 0.5); padding: 20px;">
+      <p style="color: white;">This is just a long section to enable scrolling.</p>
+    </div>
+  </div>
+</body>
+</html>

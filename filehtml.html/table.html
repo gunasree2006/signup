@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>table with form</title>
+    </head>
+    <style>
+        table,th,td{
+            border:2px solid black;
+            border-collapse:collapse;
+
+        }
+        th{
+            padding:20px;
+        }
+        td{
+            padding:10px;
+        }
+    </style>
+    <body>
+        <form>
+            <table>
+                <tr>
+                    <th>input type</th>
+                    <th>tag</th>
+
+                </tr>
+                <tr>
+                    <td><label for="username">username</label></td>
+                    <td><input type="text" id="username"></td>
+                </tr>
+                <tr>
+                    <td><label for="pass">password</label></td>
+                    <td><input type="text" id="pass"></td>
+                </tr>
+                <tr >
+                    <td rowspan="3"><label for="gender">Gender</label></td>
+                    <td><input type="radio" id="gender">male</input></td>
+                    <tr>
+                    <td><input type="radio" id="gender">female</input></td>
+                    </tr><tr>
+                    <td><input type="radio" id="gender">other</input></td>
+                </tr>
+                </tr>
+                <tr><td><label for="age">Age</label></td>
+                <td><input type="text"></td></tr>
+                <tr>
+                    <td><label for="date">Date od birth</label></td>
+                    <td><input type="date"></td>
+                </tr>
+                <tr><td>textarea</td>
+               <td><textarea name="" id="" value="enter some data" rows="10" cols="10"></textarea></td> </tr>
+            </table>
+        </form>
+    </body>
+</html>
